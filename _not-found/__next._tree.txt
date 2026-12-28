@@ -1,4 +1,4 @@
-:HL["/toyo-igaku-app-site/_next/static/chunks/1ltadyng7a9ij.css","style"]
+:HL["/toyo-igaku-app-site/_next/static/chunks/383eog97tgvwh.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"9om_oYT0kxFVvtDKbId80","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"NnDx5I43AhLdP_YYB-fA6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
