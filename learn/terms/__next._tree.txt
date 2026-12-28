@@ -1,5 +1,5 @@
-:HL["/toyo-igaku-app-site/_next/static/chunks/383eog97tgvwh.css","style"]
+:HL["/toyo-igaku-app-site/_next/static/chunks/3h_hz6btcn_i5.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"terms","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"learn","h":96,"c":"$Q2"}]]
-0:{"b":"NnDx5I43AhLdP_YYB-fA6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dRanC_gB7tkcnQYGF1kWq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
